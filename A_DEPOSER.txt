@@ -1,0 +1,16 @@
+Sealed predictions: fingerprint only
+
+Three sets of predictions about future public data were written and fixed on
+24 and 25 December 2026. They are recorded in 64 files. The files are not
+published here.
+
+The line below is the SHA-256 fingerprint of a list that gives the SHA-256
+fingerprint of each of the 64 files. When the list and the files are released,
+anyone can recompute these fingerprints and check that nothing was changed
+after the date of this deposit.
+
+SHA-256: 226f52530f854cb718fc394a3dea57f90ffcd8321ba94d211356830f98328a73
+
+What this shows: the files existed, unchanged, at the date of this deposit.
+What it does not show: that the predictions are correct, or which data the
+author had seen when writing them. The files themselves state the latter.
